@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet"
+
+href="https://maxcdn.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css">
+
+<script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.3.1/js/bootstrap.min.js">
+</script>
+<style>
+    body {
+        background-color: #391894;
+        font-family: Arial, sans-serif;
+        text-align: center;
+        padding: 20px;
+    }
+    .safari-slide {
+        height: 500px;
+        background-size: cover;
+        background-position: center;
+    }
+    .slide-forest {
+        background-image: url('https://example.com/forest.jpg');
+        background-color: #002402;
+    }
+    .slide-ocean {
+        background-image: url('https://example.com/ocean.jpg');
+        background-size: cover;
+        background-position: center;
+        background-color: #0c525c;
+    }
+    .slide-desert {
+        background-image: url('https://example.com/desert.jpg');
+        background-size: cover;
+        background-position: center;
+        background-color: #d2b48c;
+    }
+    p {
+        color: #bd1a1a;
+        font-size: 24px;
+
+    }
+</style>
+</head>
+<body data-spy="scroll" data-target="#safariNav" data-offset="60">
+    <div id="safaricarousel" class="carousel slide" data-ride="carousel">
+<ol class="carousel-indicators">
+<li data-target="#safariCarousel" data-slide-to="0" class="active"></li>
+<li data-target="#safariCarousel" data-slide-to="1"></li>
+<li data-target="#safariCarousel" data-slide-to="2"></li>
+</ol>
+<div class="carousel-inner">
+<div class="carousel-item active safari-slide slide-forest"><p class="text-blue">Forest Safari</p></div>
+<div class="carousel-item safari-slide slide-ocean"><p class="text-blue">Ocean Safari</p></div>
+<div class="carousel-item safari-slide slide-desert"><p class="text-blue">Desert Safari</p></div>
+</div>
+
+<a class="carousel-control-prev" href="#safariCarousel" data-slide="prev">
+<span class="carousel-control-prev-icon"></span>
+</a>
+<a class="carousel-control-next" href="#safariCarousel" data-slide="next">
+<span class="carousel-control-next-icon"></span>
+</a>
+
+<script src="https://code.jquery.com/jquery-3.3.1.slim.min.js"></script>
+
+<script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.3.1/js/bootstrap.min.js"></script>
+    
+</body>
+</html>
