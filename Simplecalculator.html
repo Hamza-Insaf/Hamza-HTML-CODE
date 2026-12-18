@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Calculator</title>
+</head>
+<style>
+    body{
+        background-color: rgb(255, 255, 255);;
+        font-family: Arial, Helvetica, sans-serif;
+        text-align: center;
+    }
+    h1{
+        color: rgb(0, 0, 0);
+        font-size: 50px;
+        background-color: rgb(236, 95, 201);
+    }
+    .sub{
+        color: rgb(151, 51, 51);
+        font-size: 35px;
+    }
+    p{
+        color: rgb(0, 0, 0);
+        font-size: 30px;
+    }
+    .container{
+        background-color: rgb(95, 236, 119);
+        padding: 20px;
+        border-radius: 10px;
+    }
+</style>
+<body>
+    <h1>Simple Calculator</h1>
+    <div class="container">
+        <p class="sub">Perform all operations using JavaScript</p>
+        <p id="add"></p>
+        <p id="sub"></p>
+        <p id="mul"></p>
+        <p id="div"></p>
+    </div>
+
+<script>
+  
+  var x = 10;
+var y = 2;
+var a = x + y;
+var s = x - y;
+var m = x * y;
+var d = x / y;
+
+document.getElementById("add").innerHTML = "The added value is: " + a;
+document.getElementById("sub").innerHTML = "The subtracted value is: " + s;
+document.getElementById("mul").innerHTML = "The multiplied value is: " + m;
+document.getElementById("div").innerHTML = "The divided value is: " + d;
+</script>
+
+</body>
+</html>
