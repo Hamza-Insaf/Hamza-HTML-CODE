@@ -1,0 +1,69 @@
+// Welcome Message
+
+let parkName = "wonder world";
+
+ 
+console.log("WELCOME TO " + parkName.toUpperCase());
+
+
+// Available Rides
+let rides = [
+    "Roller Coaster",
+    "Ferris Wheel",
+    "Bumper Cars"
+
+];
+
+ 
+
+console.log("Available Rides:");
+
+ 
+
+for (let i = 0; i < rides.length; i++) {
+    console.log((i + 1) + ". " + rides[i]);
+}
+
+ 
+
+// Ticket Countdown
+let tickets = 5;
+
+ 
+
+console.log("Ticket Countdown:");
+
+
+while (tickets > 0) {
+    console.log("Tickets left:", tickets);
+    tickets--;
+}
+
+ 
+
+// Ride Selection
+let choice = 2;
+
+ 
+
+console.log("Your Ride:");
+
+switch (choice) {
+    case 1:
+        console.log("Enjoy the Roller Coaster!");
+        break;
+
+    case 2:
+        console.log("Enjoy the Ferris Wheel!");
+        break;
+
+    case 3:
+        console.log("Enjoy the Bumper Cars!");
+        break;
+
+    default:
+        console.log("Invalid ride selection!");
+
+}
+
+console.log("Thank you for visiting Wonder World!");
