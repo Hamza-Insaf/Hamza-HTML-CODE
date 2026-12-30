@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Array</title>
+</head>
+<body>
+    <h1 style="font-family: fancy; font-size: 54px; color: #700303; font-weight: bold; text-decoration: underline; text-align: center;">Array</h1>
+    <p id="demo" style="font-size: 26px; color: #8c00ff; background-color: #07e036; padding: 10px; text-align: center;">BMW</p>
+<h2 style="text-align: center; color: #8c00ff;">join() and pop()</h2>
+<p>The join() method joins array elements into a string and the pop() method removes
+the last element from an array.</p>
+<p id="myjoin" style="text-align: center;"></p>
+<p id="myfirstpop" style="text-align: center;"></p>
+<p id="mysecondpop" style="text-align: center;"></p>
+
+<script>
+var cars = ["BMW", "Ferrari", "Odi"];
+document.getElementById("demo").innerHTML = cars[0];
+
+var joinedCars = cars.join(" ");
+document.getElementById("myjoin").innerHTML = joinedCars;
+
+var lastCar = cars.pop();
+document.getElementById("myfirstpop").innerHTML = "Last car removed: " + lastCar;
+
+var secondLastCar = cars.pop();
+document.getElementById("mysecondpop").innerHTML = "Second last car removed: " + secondLastCar;
+
+</script>
+</body>
+</html>
